@@ -20,3 +20,5 @@ So, they are the last to refactor, they are in src/main/resources/assets or data
 
 
 (Note : When you rename the packages, IntelliJ replaces the name of the package (net.soetch.soetchnomodtemplate) with the new name. Please verify in the Java files if they are changed.)
+
+You can also delete the .github folder.
