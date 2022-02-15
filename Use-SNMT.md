@@ -13,7 +13,7 @@ You'll have to replace (and rename the packages, can be long sorry 😭) all the
 > Reference.java (rename and change the string MOD_ID)
 
 ## The mod.toml
-You'll only have to rename the 18 (with your MODID), 24 (with your mod's name), 26 and 28 (with your links), 30 (with your mod's logo), 32 (with the credits of your mod, please keep the line with the SNMT credit, I'd be thankful!), 34 (with your name), 36 (with your description) and 40 + 52 (just replace the MODID)
+You'll only have to rename the 18 (with your MODID), 24 (with your mod's name), 26 and 28 (with your links), 30 (with your mod's logo), 32 (with the credits of your mod), 34 (with your name), 36 (with your description, please keep the line with the SNMT credit, I'd be thankful!) and 40 + 52 (just replace the MODID)
 
 ## The *.JSON files (in assets)
 So, they are the last to refactor, they are in src/main/resources/assets or data. Just change the MODID in each (or just delete them, they are examples for recipes, item and block models, etc..).
